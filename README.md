@@ -62,7 +62,9 @@ Trên máy ảo Android 14, Codex đã cài APK và kiểm tra chú thích, ch�
 
 ## Video và lịch sử Git
 
-Mở [CineMap-demo.mp4](../CineMap-demo.mp4) trong bộ bàn giao. Để mở từ README trên máy, giữ tệp video cạnh thư mục `CineMap` đã giải nén. Video quay thao tác trên máy ảo Android.
+Mở [CineMap-demo.mp4](../CineMap-demo.mp4) trong bộ bàn giao. Để mở từ README trên máy, giữ tệp video cạnh thư mục `CineMap` đã giải nén. Bản cuối dài khoảng 1 phút 25 giây. Video quay ứng dụng trên máy ảo Android, có thuyết minh tiếng Việt, phụ đề và đánh dấu trực tiếp các điểm cần chú ý.
+
+Video minh họa chọn và bỏ chọn ghế, định vị, kéo sơ đồ, tách và chụm hai ngón để thu phóng, lọc và tìm mã, đặt lại góc nhìn, mở và thu gọn bảng ghế, đồng bộ hai chiều và giữ lựa chọn khi xoay màn hình.
 
 Thư mục `CineMap` chứa repository Git cục bộ. Dùng `git log --oneline` để xem các commit. Các commit thuộc cùng phiên triển khai. Khi nộp bài qua GitHub, cần dùng URL repository và URL video có quyền truy cập phù hợp.
 
@@ -73,5 +75,14 @@ Thư mục `CineMap` chứa repository Git cục bộ. Dùng `git log --oneline`
 | OpenAI Codex | Đọc PDF, chọn đề tài số 2 là rạp chiếu phim, xác định số lượng từ cả phần yêu cầu kỹ thuật và thang điểm. | Chọn 168 vị trí để nằm trong ngưỡng 150–250 của tiêu chí chấm. |
 | OpenAI Codex | Viết và chỉnh sửa mã Java, giao diện Canvas, xử lý cử chỉ, bộ lọc, Bottom Sheet, tài nguyên Android, script dựng và kiểm tra mô hình. | D8 trong Build-Tools 34.0.0 lỗi khi xử lý enum với JDK của môi trường. Đổi sang D8 trong Build-Tools 36.0.0, dựng lại và xác minh chữ ký APK. |
 | OpenAI Codex | Chuẩn bị quy trình kiểm thử trên Android Emulator, README, video và lịch sử Git cục bộ theo từng phần. | Android Emulator mất thêm thời gian hoàn tất lần khởi động đầu. Chờ dịch vụ Android sẵn sàng rồi cài APK, kiểm thử tương tác và quay luồng thao tác. |
+| OpenAI Codex | Quay lại các thao tác còn thiếu và dựng video với lời đọc tổng hợp, phụ đề và chú thích. | Bổ sung cảnh chụm để thu nhỏ và thu gọn bảng ghế. Chỉnh bố cục và tốc độ theo phản hồi của người dùng rồi kiểm tra lại thời lượng, hình ảnh và độ đồng bộ. |
 
 Nhật ký trên ghi các thao tác đã thực hiện bởi Codex. Sinh viên bổ sung phần tự kiểm tra, điều chỉnh và xác nhận khi đã thực hiện các bước đó.
+
+### Mẫu ghi kết quả tự kiểm tra
+
+| Ngày và thiết bị | Thao tác đã trực tiếp thử | Kết quả thực tế | Điều chỉnh nếu có |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+Khi tự kiểm tra, có thể chọn A01, mở bảng ghế, phóng rồi kéo sơ đồ, chọn thêm một ghế và bỏ ghế đó từ bảng. Sau đó lọc VIP, bấm **Đặt lại** và xoay dọc–ngang–dọc để kiểm tra A01 vẫn còn trong danh sách.
