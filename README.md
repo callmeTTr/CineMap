@@ -72,14 +72,8 @@ Xem [lịch sử commit trên GitHub](https://github.com/callmeTTr/CineMap/commi
 
 ## Nhật ký sử dụng AI Agent
 
-| Agent | Công việc và mã có AI hỗ trợ | Kiểm tra và điều chỉnh |
-| --- | --- | --- |
-| OpenAI Codex | Đọc PDF, chọn đề tài số 2 là rạp chiếu phim, xác định số lượng từ cả phần yêu cầu kỹ thuật và thang điểm. | Chọn 168 vị trí để nằm trong ngưỡng 150–250 của tiêu chí chấm. |
-| OpenAI Codex | Viết và chỉnh sửa mã Java, giao diện Canvas, xử lý cử chỉ, bộ lọc, Bottom Sheet, tài nguyên Android, script dựng và kiểm tra mô hình. | D8 trong Build-Tools 34.0.0 lỗi khi xử lý enum với JDK của môi trường. Đổi sang D8 trong Build-Tools 36.0.0, dựng lại và xác minh chữ ký APK. |
-| OpenAI Codex | Chuẩn bị quy trình kiểm thử trên Android Emulator, README, video và lịch sử Git cục bộ theo từng phần. | Android Emulator mất thêm thời gian hoàn tất lần khởi động đầu. Chờ dịch vụ Android sẵn sàng rồi cài APK, kiểm thử tương tác và quay luồng thao tác. |
-| OpenAI Codex | Quay lại các thao tác còn thiếu và dựng video với lời đọc tổng hợp, phụ đề và chú thích. | Bổ sung cảnh chụm để thu nhỏ và thu gọn bảng ghế. Chỉnh bố cục và tốc độ theo phản hồi của người dùng rồi kiểm tra lại thời lượng, hình ảnh và độ đồng bộ. |
-
-Nhật ký trên ghi các thao tác đã thực hiện bởi Codex. Sinh viên bổ sung phần tự kiểm tra, điều chỉnh và xác nhận khi đã thực hiện các bước đó.
+- **Phần tôi thực hiện** — Tôi tạo repository GitHub, xem và góp ý qua các bản demo. Tôi đề xuất mở đầu ngắn, để ứng dụng chiếm phần lớn khung hình, dùng phụ đề và chú thích ngay trên thao tác, rồi điều chỉnh nhịp video và lời đọc qua các lần phản hồi.
+- **Phần AI hỗ trợ** — Tôi dùng OpenAI Codex để phân tích đề, viết mã Android và script build, kiểm thử trên máy ảo, viết tài liệu và dựng video. Khi D8 trong Build-Tools 34.0.0 gặp lỗi, Codex chuyển sang 36.0.0, dựng lại và xác minh chữ ký APK.
 
 ### Mẫu ghi kết quả tự kiểm tra
 
