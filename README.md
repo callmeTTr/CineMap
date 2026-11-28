@@ -1,5 +1,7 @@
 # CineMap
 
+**Chủ dự án:** Trinh Van Thanh ([callmeTTr](https://github.com/callmeTTr))
+
 CineMap là ứng dụng Android tiếng Việt mô phỏng chọn ghế rạp chiếu phim. Sơ đồ gồm màn chiếu, lối đi và 168 vị trí trên một Canvas, chia thành 70 ghế thường, 70 ghế VIP và 28 ghế đôi. Dữ liệu vị trí, tình trạng và giá vé là dữ liệu giả lập.
 
 ## Chạy ứng dụng
@@ -66,7 +68,7 @@ Mở [CineMap-demo.mp4](../CineMap-demo.mp4) trong bộ bàn giao. Để mở t�
 
 Video minh họa chọn và bỏ chọn ghế, định vị, kéo sơ đồ, tách và chụm hai ngón để thu phóng, lọc và tìm mã, đặt lại góc nhìn, mở và thu gọn bảng ghế, đồng bộ hai chiều và giữ lựa chọn khi xoay màn hình.
 
-Thư mục `CineMap` chứa repository Git cục bộ. Dùng `git log --oneline` để xem các commit. Các commit thuộc cùng phiên triển khai. Khi nộp bài qua GitHub, cần dùng URL repository và URL video có quyền truy cập phù hợp.
+Xem [lịch sử commit trên GitHub](https://github.com/callmeTTr/CineMap/commits/main/) hoặc dùng `git log --oneline` trong thư mục dự án. Bảy commit đầu thuộc phiên triển khai ban đầu. Các commit sau ghi lại những lần cập nhật hồ sơ.
 
 ## Nhật ký sử dụng AI Agent
 
