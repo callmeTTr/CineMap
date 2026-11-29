@@ -38,6 +38,9 @@ public final class MapChecks {
         check(recreated.selected.size() == 1 && recreated.includes(first), "Rotation restoration");
         recreated.tap(first);
         check(recreated.total() == 0, "Deselection");
+        model.tap(first);
+        check(model.selected.isEmpty() && model.total() == 0,
+                "Tapping the selected seat after clearing filters should deselect it and reset the total");
 
         Camera camera = new Camera();
         camera.resize(720, 624);
