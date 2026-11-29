@@ -64,7 +64,7 @@ Trên máy ảo Android 14, Codex đã cài APK và kiểm tra chú thích, ch�
 
 ## Video và lịch sử Git
 
-Mở [CineMap-demo.mp4](../CineMap-demo.mp4) trong bộ bàn giao. Để mở từ README trên máy, giữ tệp video cạnh thư mục `CineMap` đã giải nén. Bản cuối dài khoảng 1 phút 25 giây. Video quay ứng dụng trên máy ảo Android, có thuyết minh tiếng Việt, phụ đề và đánh dấu trực tiếp các điểm cần chú ý.
+[Xem video demo CineMap trên Google Drive](https://drive.google.com/file/d/1fh9q-HcqM_uavyrOO3xp-jpVJFMOqvWB/view?usp=drive_link). Video dài khoảng 1 phút 25 giây, quay ứng dụng trên máy ảo Android, có thuyết minh tiếng Việt, phụ đề và đánh dấu trực tiếp các điểm cần chú ý.
 
 Video minh họa chọn và bỏ chọn ghế, định vị, kéo sơ đồ, tách và chụm hai ngón để thu phóng, lọc và tìm mã, đặt lại góc nhìn, mở và thu gọn bảng ghế, đồng bộ hai chiều và giữ lựa chọn khi xoay màn hình.
 
