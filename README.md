@@ -86,4 +86,3 @@ Xem [lịch sử commit trên GitHub](https://github.com/callmeTTr/CineMap/commi
 | Máy ảo Android 14, Codex | Kéo và thu phóng bằng hai ngón, chọn F08 trên sơ đồ rồi bỏ F08 từ bảng ghế. | F08 được thêm vào bảng khi chọn. Khi bỏ từ bảng, ghế trở về màu ban đầu và tổng tiền giảm từ 170.000 đ về 70.000 đ. | Đã ghi lại trong video demo. |
 | Máy ảo Android 14, Codex | Giữ ghế A01 trong bảng, bật lọc VIP, bấm **Đặt lại** và xoay dọc–ngang–dọc. | Tỷ lệ về 100%, bộ lọc vẫn báo 70/168 vị trí và bảng vẫn giữ A01 sau khi xoay. | Đã ghi lại trong video demo. |
 
-Khi tự chạy thử, sinh viên có thể bổ sung một dòng ghi ngày, thiết bị, thao tác đã thử và kết quả thực tế của mình.
