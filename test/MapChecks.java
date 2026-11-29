@@ -25,6 +25,13 @@ public final class MapChecks {
         check(model.includes(first), "A filtered seat responded to tap");
         model.filter(Cinema.Kind.VIP, " a01 ");
         check(model.matches == 0, "Combined empty result");
+        model.filter(Cinema.Kind.ALL, "");
+        check(model.matches == 168, "Clearing filters should restore all seats");
+        for (Cinema.Seat seat : model.cinema.seats) {
+            check(model.matches(seat), "Seat still hidden after clearing filters: " + seat.code);
+        }
+        check(model.selected.size() == 1 && model.includes(first) && model.total() == 70000,
+                "Clearing filters should retain the selected seat and price");
         Selection recreated = new Selection();
         recreated.restore(model.snapshot());
         recreated.restore(new int[]{first.index, booked.index, locked.index, -1, 168});

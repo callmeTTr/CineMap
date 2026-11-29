@@ -73,12 +73,16 @@ Xem [lịch sử commit trên GitHub](https://github.com/callmeTTr/CineMap/commi
 ## Nhật ký sử dụng AI Agent
 
 - **Phần tôi thực hiện** — Tôi tạo repository GitHub, xem và góp ý qua các bản demo. Tôi đề xuất mở đầu ngắn, để ứng dụng chiếm phần lớn khung hình, dùng phụ đề và chú thích ngay trên thao tác, rồi điều chỉnh nhịp video và lời đọc qua các lần phản hồi.
+- **Đóng góp vào kiểm thử mã** — Tôi chọn bổ sung ca xóa bộ lọc để xác nhận sơ đồ hiện lại đủ 168 vị trí. Codex hiện thực ca này trong `test/MapChecks.java`, kiểm tra thêm ghế đã chọn và tổng tiền, rồi chạy lại bộ kiểm thử.
 - **Phần AI hỗ trợ** — Tôi dùng OpenAI Codex để phân tích đề, viết mã Android và script build, kiểm thử trên máy ảo, viết tài liệu và dựng video. Khi D8 trong Build-Tools 34.0.0 gặp lỗi, Codex chuyển sang 36.0.0, dựng lại và xác minh chữ ký APK.
 
-### Mẫu ghi kết quả tự kiểm tra
+### Kết quả kiểm tra đã xác minh
 
-| Ngày và thiết bị | Thao tác đã trực tiếp thử | Kết quả thực tế | Điều chỉnh nếu có |
+| Môi trường và người thực hiện | Thao tác kiểm tra | Kết quả thực tế | Điều chỉnh nếu có |
 | --- | --- | --- | --- |
-|  |  |  |  |
+| Java trên Windows, Codex | Chọn A01, lọc VIP và tìm A01 để tạo kết quả rỗng, sau đó xóa cả hai điều kiện. | Từ 0 kết quả về đủ 168 vị trí. A01 vẫn được chọn, tổng tiền vẫn là 70.000 đ. | Bổ sung ca kiểm tra trong `MapChecks.java`. |
+| Java trên Windows, Codex | Phóng và kéo sơ đồ, sau đó kiểm tra điểm sát cạnh từng ghế và điểm nằm ngay ngoài cạnh. | Cả 168 điểm phía trong trúng đúng ghế. Các điểm phía ngoài nằm trong lối đi và không trúng ghế. | Bộ kiểm thử chạy thành công. |
+| Máy ảo Android 14, Codex | Kéo và thu phóng bằng hai ngón, chọn F08 trên sơ đồ rồi bỏ F08 từ bảng ghế. | F08 được thêm vào bảng khi chọn. Khi bỏ từ bảng, ghế trở về màu ban đầu và tổng tiền giảm từ 170.000 đ về 70.000 đ. | Đã ghi lại trong video demo. |
+| Máy ảo Android 14, Codex | Giữ ghế A01 trong bảng, bật lọc VIP, bấm **Đặt lại** và xoay dọc–ngang–dọc. | Tỷ lệ về 100%, bộ lọc vẫn báo 70/168 vị trí và bảng vẫn giữ A01 sau khi xoay. | Đã ghi lại trong video demo. |
 
-Khi tự kiểm tra, có thể chọn A01, mở bảng ghế, phóng rồi kéo sơ đồ, chọn thêm một ghế và bỏ ghế đó từ bảng. Sau đó lọc VIP, bấm **Đặt lại** và xoay dọc–ngang–dọc để kiểm tra A01 vẫn còn trong danh sách.
+Khi tự chạy thử, sinh viên có thể bổ sung một dòng ghi ngày, thiết bị, thao tác đã thử và kết quả thực tế của mình.
